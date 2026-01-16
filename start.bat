@@ -1,0 +1,1 @@
+"D:\JDK11\jdk-11.0.11\bin\javaw.exe" -jar JFLAP7.1.jar
